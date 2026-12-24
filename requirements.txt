@@ -1,0 +1,9 @@
+fastf1>=3.4.0
+PySide6>=6.7.0
+pyqtgraph>=0.13.7
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+requests>=2.30.0
+pytest>=8.2.0
+pytest-qt>=4.4.0
