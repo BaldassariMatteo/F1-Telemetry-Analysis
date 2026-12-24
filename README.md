@@ -6,7 +6,7 @@
 ![Data Engine](https://img.shields.io/badge/Data-FastF1%20%2B%20OpenF1-FF8000)
 ![Tests](https://img.shields.io/badge/Tests-pytest%20%2B%20pytest--qt-22C55E)
 
-**F1 Telemetry Studio** is a high-performance native desktop telemetry & race-engineering suite built in **100% Python** (`PySide6` + `PyQtGraph` + `FastF1` / `OpenF1`). Inspired by professional motorsport pitwall tools (*MoTeC i2* / *F1 Pitwall*), it lets you inspect single-driver laps or compare up to **3 drivers / laps simultaneously** across 7 synchronized telemetry channels, an interactive 2D circuit map, and a tyre-stint & sector analysis dashboard.
+**F1 Telemetry Studio** is a native desktop telemetry & race-engineering suite built in **100% Python** (`PySide6` + `PyQtGraph` + `FastF1` / `OpenF1`). Inspired by professional motorsport pitwall tools (*MoTeC i2* / *F1 Pitwall*), it lets you inspect single-driver laps or compare up to **3 drivers / laps simultaneously** across 7 synchronized telemetry channels, an interactive 2D circuit map, and a tyre-stint & sector analysis dashboard.
 
 ---
 
